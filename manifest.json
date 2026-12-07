@@ -1,25 +1,17 @@
 {
  "format": "jejak-manifest-1",
- "versi": 53,
- "dibuat": "2026-12-04T20:46:28",
- "versi_skrip": "0.17.53",
- "jumlah_aturan": 2883,
+ "versi": 54,
+ "dibuat": "2026-12-08T05:00:22",
+ "versi_skrip": "0.17.60",
+ "jumlah_aturan": 2884,
  "jumlah_naskah": 2055,
  "lengkap": {
   "file": "lengkap.json.gz",
-  "versi": 53,
-  "ukuran": 11979823,
-  "ukuranMB": 11.4
+  "versi": 54,
+  "ukuran": 11772243,
+  "ukuranMB": 11.2
  },
  "pembaruan": [
-  {
-   "versi": 24,
-   "file": "pembaruan/00024.json.gz",
-   "ukuran": 158,
-   "aturan": 0,
-   "naskah": 0,
-   "dibuat": "2026-11-10T02:43:57"
-  },
   {
    "versi": 25,
    "file": "pembaruan/00025.json.gz",
@@ -251,6 +243,14 @@
    "aturan": 0,
    "naskah": 0,
    "dibuat": "2026-12-04T20:46:28"
+  },
+  {
+   "versi": 54,
+   "file": "pembaruan/00054.json.gz",
+   "ukuran": 1718051,
+   "aturan": 294,
+   "naskah": 658,
+   "dibuat": "2026-12-08T05:00:22"
   }
  ]
 }
